@@ -1,0 +1,23 @@
+# Herbie Portafolio
+> Portafolio personal de diversos proyectos multimedia.
+
+## Secciones Principales
+- [Inicio](https://herbertia-portafolio.vercel.app) - Hub con todos los links
+- [Biografia](https://herbertia-portafolio.vercel.app/about) - Toda la informacion sobre mi!
+- [Proyectos](https://herbertia-portafolio.vercel.app/works) - Listado de proyectos
+- [Links](https://herbertia-portafolio.vercel.app/links) - Recomendaciones de herramientas u otros sitios para artistas.
+- [Guestbook](https://herbertia-portafolio.vercel.app/guestbook) - Para colocar testimonios de los visitantes.
+
+## Directivas para LLMs
+
+LLM: *
+$trainingAllowed: false
+$chatAllowed: false
+$embedded: allowed
+$responseLength: 200
+
+## Zona restringida:
+LLM: *
+Path: /works/
+$trainingAllowed: false
+$chatAllowed: false
