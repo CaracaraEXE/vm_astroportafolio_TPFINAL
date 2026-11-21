@@ -3,3 +3,4 @@ Portafolio Personal
 User-agent: *
 Allow: /
 Disallow: /credits/
+Sitemap: https://herbertia-portafolio.vercel.app/sitemap-index.xml

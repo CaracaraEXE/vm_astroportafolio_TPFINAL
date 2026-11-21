@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@astrojs/node": "^11.1.11",
+    "@astrojs/sitemap": "^3.7.6",
     "@fontsource/jura": "^5.3.0",
     "@fontsource/michroma": "^5.3.0",
     "@fontsource/suse-mono": "^5.3.0",

@@ -5,8 +5,11 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 import tailwindcss from '@tailwindcss/vite';
 
+import sitemap from "@astrojs/sitemap";
+
 // https://astro.build/config
 export default defineConfig({
+  site:'https://herbertia-portafolio.vercel.app',
   vite: {
     plugins: [tailwindcss()],
     css:{
@@ -34,5 +37,5 @@ export default defineConfig({
   }
 ],
 
-  integrations: [webcore()]
+  integrations: [webcore(), sitemap()]
 });
