@@ -36,7 +36,7 @@ Durante el proceso de este portafolio sólo se utilizó a **Google Gemini Pro (E
 Especificamente, consulte por los siguientes problemas:
 - Un problema de .map() con el array hard-codeado en timeline.astro (Error propio que detecté gracias a la respuesta)
 - Complicaciones con importar SVGs dentro de un componente (Al final relei la documentacion y opte por importar el SVG y usarlo como componente en si)
-- Consultar sobre problemas que tuve al seguir el tutorial de () para realizar un dropdown-opener (Usando EventListeners). El resultado se halla en *dropdown.js*.
+- Consultar sobre problemas que tuve al seguir el tutorial de Coding2GO para realizar un dropdown-opener (Usando EventListeners). El resultado se halla en *dropdown.js*.
 - Arreglar un schema Zod para las colecciones de AstroJS; asi como su previa importacion a través de Props y variables que extraen los datos, ej {work.data} (Deprecado al ser reemplazado por la API de Supabase).
 - Usar una imagen como propiedad CSS `background-image`. Estaba tan deseperada que probé TODAS las respuestas que me dió, y la unica que remotamente dió algo fue *`style={'background-image: url('${herb.src}');'}*.
 - Solucionar un error de conexión de Supabase (No me ayudo para nada, pero lo solucione sola en el 2do intento de integracion)
